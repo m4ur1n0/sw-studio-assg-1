@@ -7,7 +7,7 @@
 <div id="todos">
   <% @todos.each do |todo| %>
     <%= render todo %>
-    <p>
+    <p class="show-todo">
       <%= link_to "Show this todo", todo %>
     </p>
   <% end %>

@@ -8,3 +8,53 @@
  *
  * Consider organizing styles into separate files for maintainability.
  */
+
+
+ .todo-card {
+    max-width: 400px;
+
+    /* margin: 1rem; */
+    padding: 1rem;
+
+    border-radius: 12px;
+    background-color: #fff;
+
+
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    border: 1px solid #e5e7eb;
+  }
+  .todo-card h2 {
+    margin-bottom: 0.5rem;
+    font-size: 1.2rem;
+    font-weight: 600;
+
+    color: #333;
+  }
+  .todo-card p {
+    margin: 0.3rem 0;
+    font-size: 0.9rem;
+
+    color: #555;
+  }
+  .todo-card .done {
+    color: #16a34a;
+    font-weight: 500;
+  }
+
+
+  .todo-card .not-done {
+    color: #dc2626;
+    font-weight: 500;
+  }
+  
+  .show-todo {
+    background-color : #bbb;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    border: 1px solid #999999;
+    border-radius: 8px;
+    padding : 0.5rem;
+    margin-left : 1rem;
+    margin-bottom : 2rem;
+    width : 100px;
+
+  }

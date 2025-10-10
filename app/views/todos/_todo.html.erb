@@ -1,4 +1,4 @@
-<div id="<%= dom_id todo %>">
+<div id="<%= dom_id todo %>" class="todo-card" >
   <p>
     <strong>Description:</strong>
     <%= todo.description %>
@@ -9,7 +9,7 @@
     <%= todo.due_date %>
   </p>
 
-  <p>
+  <p class="<%= todo.done ? 'done' : 'not-done' %>">
     <strong>Done:</strong>
     <%= todo.done ? "Yes" : "No" %>
   </p>
